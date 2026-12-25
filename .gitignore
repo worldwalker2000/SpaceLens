@@ -1,0 +1,11 @@
+# Build products and local development settings
+.build/
+*.app/
+*.dSYM/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+._*
+.env
+.env.*
